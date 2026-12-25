@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PookBeat — Privacy Policy / 개인정보처리방침</title>
+  <style>
+    :root { --bg: #faf6ef; --card: #fffdf9; --ink: #2c221b; --muted: #6e5c4e; --accent: #b85c38; --border: rgba(44,34,27,0.12); }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, 'Pretendard', 'Segoe UI', sans-serif; line-height: 1.65; padding: 36px 20px; }
+    .wrap { max-width: 760px; margin: 0 auto; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 36px 40px; box-shadow: 0 12px 32px rgba(44,34,27,0.06); }
+    h1 { margin: 0 0 6px; font-size: 26px; letter-spacing: -0.02em; }
+    .meta { color: var(--muted); font-size: 13px; margin-bottom: 24px; }
+    h2 { margin: 28px 0 10px; font-size: 18px; color: var(--accent); border-bottom: 1px solid var(--border); padding-bottom: 6px; }
+    h3 { margin: 18px 0 6px; font-size: 15px; }
+    ul { padding-left: 20px; margin: 6px 0 12px; }
+    li { margin-bottom: 6px; }
+    code { background: rgba(184,92,56,0.1); color: var(--accent); padding: 1px 6px; border-radius: 6px; font-size: 0.92em; }
+    .badge { display: inline-block; background: rgba(184,92,56,0.12); color: var(--accent); font-weight: 700; font-size: 11px; padding: 2px 9px; border-radius: 99px; margin-bottom: 10px; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="badge">LOCAL-FIRST · ZERO TRACKING</div>
+    <h1>PookBeat Privacy Policy / 개인정보처리방침</h1>
+    <div class="meta">Effective Date: 2026-12-25 · Developer: pookim</div>
+
+    <h2>English</h2>
+    <p><strong>PookBeat — YouTube Music Mini Widget Bridge</strong> ("the Extension") communicates exclusively with the PookBeat Desktop App running locally on your computer.</p>
+    <h3>1. No Personal Data Collection</h3>
+    <ul>
+      <li>We do <strong>not</strong> collect, store, sell, or send personal data, account credentials, browsing history, or telemetry to any external server.</li>
+      <li>No ads, analytics, or third-party trackers exist in the Extension.</li>
+    </ul>
+    <h3>2. Local-Only Communication</h3>
+    <ul>
+      <li>Track metadata, playback position, volume, repeat state, and visible YouTube Music lyrics on <code>https://music.youtube.com/*</code> are sent <strong>only</strong> to <code>ws://127.0.0.1:47821</code> on your own PC.</li>
+    </ul>
+    <h3>3. Permissions</h3>
+    <ul>
+      <li><code>https://music.youtube.com/*</code>: Read current playback info and execute user-triggered controls on YouTube Music tabs.</li>
+      <li><code>http://127.0.0.1/*</code>: Connect strictly to your local PookBeat desktop app.</li>
+      <li><code>tabs</code>, <code>scripting</code>, <code>alarms</code>: Detect open YouTube Music tabs for auto-show/hide, sync exact player clock, and keep the Manifest V3 local bridge alive during playback.</li>
+    </ul>
+
+    <h2>한국어</h2>
+    <p><strong>PookBeat — YouTube Music Mini Widget Bridge</strong>는 사용자 PC 내부에서만 동작하는 로컬 우선 확장 프로그램입니다.</p>
+    <h3>1. 개인정보 미수집 원칙</h3>
+    <ul>
+      <li>구글 계정 정보, 개인정보, 방문 기록, 음악 감상 이력, 분석 데이터를 외부 서버로 일절 수집·전송·판매하지 않습니다.</li>
+      <li>광고 및 외부 추적 스크립트가 전혀 포함되어 있지 않습니다.</li>
+    </ul>
+    <h3>2. 로컬 전용 통신</h3>
+    <ul>
+      <li><code>https://music.youtube.com/*</code> 탭의 현재 재생 정보(제목·가수·시간·볼륨·가사)는 오직 내 PC 내부(<code>ws://127.0.0.1:47821</code>)의 PookBeat 데스크톱 앱으로만 전달됩니다.</li>
+    </ul>
+    <h3>3. 권한 사용 목적</h3>
+    <ul>
+      <li><code>https://music.youtube.com/*</code>: YouTube Music 재생 상태 읽기 및 재생/정지·배속·볼륨 제어.</li>
+      <li><code>http://127.0.0.1/*</code>: 로컬 PookBeat 앱 연결 전용.</li>
+      <li><code>tabs</code>, <code>scripting</code>, <code>alarms</code>: YouTube Music 탭 활성화 감지(자동 표시/숨김), 정밀 시계 연동 및 MV3 로컬 연결 유지.</li>
+    </ul>
+  </main>
+</body>
+</html>
